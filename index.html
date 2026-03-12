@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parquímetro</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <main>
+        <h1>Parquímetro</h1>
+        <label for="valor">Digite o valor:</label>
+        <input type="text" required id="valor" placeholder="R$1,00, R$1,75 ou R$3,00">
+
+        <div id="botoesValores">
+            <button onclick="vaga0.min30()">R$1,00</button>
+            <button onclick="vaga0.min60()">R$1,75</button>
+            <button onclick="vaga0.min120()">R$3,00</button>
+        </div>
+        <div id="botoesTempo">
+            
+            <button onclick="vaga0.iniciarTempo()">Iniciar</button>
+            <button onclick="vaga0.limpaDisplay()">Parar</button>
+        </div>
+        <h2 id="tempo">00:00:00</h2>
+    </main>
+    
+</body>
+</html>

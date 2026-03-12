@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+body{
+    padding: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    box-shadow: 1px 1px 5px rgba(0,0,0,0.2);
+    border: 1px solid black;
+    padding: 5rem;
+    
+}
+
+h2{
+    font-size: 2rem;
+    border: 1px solid black;
+    padding: 1rem;
+}
